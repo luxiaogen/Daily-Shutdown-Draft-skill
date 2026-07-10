@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Shutdown Draft"
+  short_description: "Create evidence-based daily research shutdown drafts."
+  default_prompt: "Use $daily-shutdown-draft to collect today's work and draft a concise shutdown note."
