@@ -1,5 +1,7 @@
 # Daily Shutdown Draft：每日收尾草稿 Skill
 
+[简体中文](README.md) | [English](README.en.md)
+
 `Daily Shutdown Draft` 是一个可安装的 Codex skill，并附带可选的 Raycast Script Command。它会根据当天的 Git 元数据、Obsidian 笔记路径和训练日志路径，生成一份可继续补充的每日研究收尾草稿。
 
 采集器只读取 Git 分支、提交、工作树状态，以及文件路径和修改时间；不会读取笔记正文、日志正文、密钥、浏览器数据或其他未纳入范围的个人目录。
